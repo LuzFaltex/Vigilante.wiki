@@ -1,3 +1,5 @@
+# Contents
+
 * [Home](https://github.com/LuzFaltex/Vigilante/wiki)
 
 * [Features](https://github.com/LuzFaltex/Vigilante/wiki/Features)
