@@ -1,6 +1,6 @@
 Welcome to the Vigilante wiki!
 
-# Getting Started
+## Getting Started
 
 Vigilante is an inventory and issue tracking system for security teams. This app was originally written for [Pine Fur Con](https://pinefurcon.org/) in South Portland, Maine, but it is designed to be used by any security team.
 
